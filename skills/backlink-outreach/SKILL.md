@@ -1,6 +1,6 @@
 ---
 name: backlink-outreach
-description: Build a backlink outreach campaign with SEOsorted — prospects from competitor link intersect, the backlink gap and the sites AI answers cite, vetted by Domain Rating, with a personalised pitch email drafted for each. Drafts only; the user sends. Use when the user asks for outreach targets, link prospects, sites that link to competitors but not to us, guest post or resource link pitches, or to write outreach emails.
+description: Build a backlink outreach campaign with Ferrel — prospects from competitor link intersect, the backlink gap and the sites AI answers cite, vetted by Domain Rating, with a personalised pitch email drafted for each. Drafts only; the user sends. Use when the user asks for outreach targets, link prospects, sites that link to competitors but not to us, guest post or resource link pitches, or to write outreach emails.
 ---
 
 # Backlink outreach

@@ -1,6 +1,6 @@
 ---
 name: domain-authority-check
-description: Check Domain Rating (Ahrefs DR), Domain Rank and referring domains for one domain or up to 50 at once with SEOsorted, plus a full organic and backlink overview of any domain. Use when the user asks for a site's DR or domain authority, wants to vet link prospects, sort a list of sites by authority, or size up any domain's traffic and links.
+description: Check Domain Rating (Ahrefs DR), Domain Rank and referring domains for one domain or up to 50 at once with Ferrel, plus a full organic and backlink overview of any domain. Use when the user asks for a site's DR or domain authority, wants to vet link prospects, sort a list of sites by authority, or size up any domain's traffic and links.
 ---
 
 # Domain authority check

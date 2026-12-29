@@ -1,6 +1,6 @@
 ---
 name: comparison-pages
-description: Create "Brand vs Competitor" and alternative comparison pages with SEOsorted, built from the workspace's real competitor data, with comparison tables, an honest "where they offer more" section, FAQ and CTA. Use when the user asks for comparison pages, "X vs Y" articles, competitor alternative pages, or bottom-of-funnel content that converts.
+description: Create "Brand vs Competitor" and alternative comparison pages with Ferrel, built from the workspace's real competitor data, with comparison tables, an honest "where they offer more" section, FAQ and CTA. Use when the user asks for comparison pages, "X vs Y" articles, competitor alternative pages, or bottom-of-funnel content that converts.
 ---
 
 # Comparison pages

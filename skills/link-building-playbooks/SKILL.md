@@ -1,6 +1,6 @@
 ---
 name: link-building-playbooks
-description: Run white-hat link-building playbooks end to end — broken link replacement, link reclamation, unlinked brand mentions, outdated statistics, resource pages, competitor link intersect and AI-citation listicle outreach — from prospecting with SEOsorted's backlink data to ready-to-send drafts. Use when the user asks for link building strategies, how to get backlinks, outreach campaigns, broken link building, or unlinked mentions.
+description: Run white-hat link-building playbooks end to end — broken link replacement, link reclamation, unlinked brand mentions, outdated statistics, resource pages, competitor link intersect and AI-citation listicle outreach — from prospecting with Ferrel's backlink data to ready-to-send drafts. Use when the user asks for link building strategies, how to get backlinks, outreach campaigns, broken link building, or unlinked mentions.
 ---
 
 # Link-building playbooks

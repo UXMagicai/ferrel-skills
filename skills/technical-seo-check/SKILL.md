@@ -1,6 +1,6 @@
 ---
 name: technical-seo-check
-description: Free technical SEO check for any website — robots.txt rules (including AI crawlers like GPTBot and ClaudeBot), XML sitemap health, indexability, canonical tags, meta robots, titles, meta descriptions, headings, structured data, Core Web Vitals and broken links on key pages. Uses SEOsorted's free page checks when connected, the agent's own fetch tools otherwise. Use when the user asks for a quick technical SEO check, robots.txt review, sitemap check, "can Google index my site", or "is my site blocking AI bots".
+description: Free technical SEO check for any website — robots.txt rules (including AI crawlers like GPTBot and ClaudeBot), XML sitemap health, indexability, canonical tags, meta robots, titles, meta descriptions, headings, structured data, Core Web Vitals and broken links on key pages. Uses Ferrel's free page checks when connected, the agent's own fetch tools otherwise. Use when the user asks for a quick technical SEO check, robots.txt review, sitemap check, "can Google index my site", or "is my site blocking AI bots".
 allowed-tools: WebFetch Bash(curl *)
 ---
 
@@ -8,7 +8,7 @@ allowed-tools: WebFetch Bash(curl *)
 
 Site-wide quick check. For one page in depth use `page-seo-audit`; for a full crawl with tracked issues and fix steps, `seo-audit`.
 
-## With SEOsorted connected (preferred)
+## With Ferrel connected (preferred)
 
 `audit_page` works on any public URL and uses no credits (rate-limited per workspace).
 

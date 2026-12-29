@@ -1,6 +1,6 @@
 ---
 name: seo-report
-description: Produce an SEO performance report from SEOsorted's Google Search Console and GA4 data — clicks, impressions, CTR, position, sessions, conversions, revenue by channel, AI-assistant referrals, top pages and queries, content attribution, winners and losers — for a weekly review or a client. Use when the user asks how their SEO is doing, for an SEO report, traffic report, Search Console or GA4 summary, which articles drive traffic or conversions, or why traffic changed.
+description: Produce an SEO performance report from Ferrel's Google Search Console and GA4 data — clicks, impressions, CTR, position, sessions, conversions, revenue by channel, AI-assistant referrals, top pages and queries, content attribution, winners and losers — for a weekly review or a client. Use when the user asks how their SEO is doing, for an SEO report, traffic report, Search Console or GA4 summary, which articles drive traffic or conversions, or why traffic changed.
 ---
 
 # SEO report

@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "seosorted": {
+    "ferrel": {
       "type": "http",
-      "url": "https://seosorted.ai/api/mcp"
+      "url": "https://ferrel.ai/api/mcp"
     }
   }
 }

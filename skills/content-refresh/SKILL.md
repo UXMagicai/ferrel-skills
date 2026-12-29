@@ -1,6 +1,6 @@
 ---
 name: content-refresh
-description: Find and improve existing pages that are close to ranking (page 2, positions 8–20), losing clicks, or getting impressions without clicks, using SEOsorted's Search Console and GA4 data, then edit and republish them. Use when the user asks to optimize existing content, refresh old posts, fix declining traffic, improve CTR, find quick SEO wins, or update articles that dropped.
+description: Find and improve existing pages that are close to ranking (page 2, positions 8–20), losing clicks, or getting impressions without clicks, using Ferrel's Search Console and GA4 data, then edit and republish them. Use when the user asks to optimize existing content, refresh old posts, fix declining traffic, improve CTR, find quick SEO wins, or update articles that dropped.
 ---
 
 # Content refresh
@@ -20,7 +20,7 @@ Pages that already rank on page 2 have authority. Moving them up is usually fast
 ## 2. Diagnose each page
 
 1. `get_search_traffic` `view: "page"` with `page_url` — its queries and position changes.
-2. Find the SEOsorted article: `list_articles` with `search`, then `get_article` with `article_id`.
+2. Find the Ferrel article: `list_articles` with `search`, then `get_article` with `article_id`.
 3. `review_article` `view: "score"` (score, failing checks, 30-day clicks and queries) and `view: "fixes"` (prioritised fixes). Free.
 4. `get_google_results` with the top query (1 keyword lookup credit) — what now ranks above it and which SERP features (AI Overview, People Also Ask) it competes with.
 5. Diagnose with evidence:
@@ -35,6 +35,6 @@ Write a concrete plan per page: new title/meta (within 60 / 160 characters), sec
 
 Apply with `update-and-republish`: `suggest_article_changes` (`kind: "meta"` or `"links"`) for ideas, `rewrite_article` for a passage, `update_article` to save title, body or meta, then `update_live_article` with `confirm: true` — only after the user approves pushing it live. None of the edits use article credits.
 
-Non-SEOsorted pages are edited in the user's CMS; hand over the plan.
+Non-Ferrel pages are edited in the user's CMS; hand over the plan.
 
 Re-check with `get_search_traffic` `view: "page"` after 2–4 weeks.

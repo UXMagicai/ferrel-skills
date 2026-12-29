@@ -1,6 +1,6 @@
 ---
 name: link-reclamation
-description: Recover backlinks pointing at dead or moved pages on the user's site with SEOsorted — finds the dead URLs that still have links, re-checks them live, matches each to the closest live page, and produces a 301 redirect map. Use when the user asks to reclaim lost links, fix broken backlinks, find 404 pages with backlinks, redirect old URLs after a migration, or for quick link-building wins.
+description: Recover backlinks pointing at dead or moved pages on the user's site with Ferrel — finds the dead URLs that still have links, re-checks them live, matches each to the closest live page, and produces a 301 redirect map. Use when the user asks to reclaim lost links, fix broken backlinks, find 404 pages with backlinks, redirect old URLs after a migration, or for quick link-building wins.
 ---
 
 # Link reclamation
@@ -25,4 +25,4 @@ Plus one line per URL to recreate instead of redirect.
 
 ## Guardrails
 
-SEOsorted does not change redirects on the site; the user applies them. Never redirect everything to the homepage — Google treats that as a soft 404. Where a linking page links to a wrong URL on the user's site, `backlink-outreach` can draft a correction request (`pitch_type: "broken_link"`).
+Ferrel does not change redirects on the site; the user applies them. Never redirect everything to the homepage — Google treats that as a soft 404. Where a linking page links to a wrong URL on the user's site, `backlink-outreach` can draft a correction request (`pitch_type: "broken_link"`).

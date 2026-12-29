@@ -1,6 +1,6 @@
 ---
 name: site-settings
-description: Read and change how SEOsorted writes, illustrates and publishes for a site — business profile, article defaults (length, tone, perspective, model, research depth, internal links, table of contents, CTAs), image styles and presets, brand color, YouTube embeds, the default publishing destination and auto-publish. Use when the user asks to change article settings, default article length, image style, featured images, brand color, auto-publish, the blog path, or wants to see the workspace's current settings.
+description: Read and change how Ferrel writes, illustrates and publishes for a site — business profile, article defaults (length, tone, perspective, model, research depth, internal links, table of contents, CTAs), image styles and presets, brand color, YouTube embeds, the default publishing destination and auto-publish. Use when the user asks to change article settings, default article length, image style, featured images, brand color, auto-publish, the blog path, or wants to see the workspace's current settings.
 ---
 
 # Site settings

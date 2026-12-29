@@ -1,6 +1,6 @@
 ---
 name: publish-to-cms
-description: Publish or republish SEOsorted articles to the connected CMS (WordPress, Webflow, Shopify, Strapi or a custom webhook). Use when the user asks to publish an article now, push changes live, republish an updated post, or check which publishing integrations are connected.
+description: Publish or republish Ferrel articles to the connected CMS (WordPress, Webflow, Shopify, Strapi or a custom webhook). Use when the user asks to publish an article now, push changes live, republish an updated post, or check which publishing integrations are connected.
 ---
 
 # Publish to CMS

@@ -1,6 +1,6 @@
 ---
 name: serp-analysis
-description: Read live Google results for any keyword in any country with SEOsorted — the top 10 organic results, SERP features (AI Overview and its cited sources, featured snippet, People Also Ask, videos, local pack), volume, KD and CPC — and check where any domain ranks across up to 20 keywords. Use when the user asks who ranks for a keyword, what the SERP looks like, whether there is an AI Overview, rank checks, "where do we rank for X", or what it takes to rank.
+description: Read live Google results for any keyword in any country with Ferrel — the top 10 organic results, SERP features (AI Overview and its cited sources, featured snippet, People Also Ask, videos, local pack), volume, KD and CPC — and check where any domain ranks across up to 20 keywords. Use when the user asks who ranks for a keyword, what the SERP looks like, whether there is an AI Overview, rank checks, "where do we rank for X", or what it takes to rank.
 ---
 
 # SERP analysis

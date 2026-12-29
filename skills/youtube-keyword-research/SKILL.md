@@ -1,6 +1,6 @@
 ---
 name: youtube-keyword-research
-description: Find YouTube video keywords and questions with search volume and a competition reading of the YouTube results (views, channel size, video age, Shorts share), plus the top videos and title ideas for a topic, using SEOsorted. Use when the user asks for YouTube keyword research, video topic ideas, how competitive a YouTube topic is, what to title a video, or which videos rank on YouTube for a search.
+description: Find YouTube video keywords and questions with search volume and a competition reading of the YouTube results (views, channel size, video age, Shorts share), plus the top videos and title ideas for a topic, using Ferrel. Use when the user asks for YouTube keyword research, video topic ideas, how competitive a YouTube topic is, what to title a video, or which videos rank on YouTube for a search.
 ---
 
 # YouTube keyword research

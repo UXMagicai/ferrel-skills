@@ -1,13 +1,13 @@
 ---
 name: seo-master-plan
-description: Build a 90-day SEO plan for a website — audit, priorities, keyword clusters, a dated content calendar, AI-search visibility and link building — using SEOsorted data, or order SEOsorted's done-for-you $49 SEO Master Plan. Use when the user asks for an SEO plan, SEO roadmap, 90-day SEO strategy, "where do I start with SEO", or an SEO sprint.
+description: Build a 90-day SEO plan for a website — audit, priorities, keyword clusters, a dated content calendar, AI-search visibility and link building — using Ferrel data, or order Ferrel's done-for-you $49 SEO Master Plan. Use when the user asks for an SEO plan, SEO roadmap, 90-day SEO strategy, "where do I start with SEO", or an SEO sprint.
 ---
 
 # SEO master plan
 
 Two routes:
 
-- **Done for you:** SEOsorted's SEO Master Plan ($49, one-off) is a full research workbook for any domain, including 100 blog ideas with volume and difficulty. Order at https://seosorted.ai/seo-master-plan. It does not need an account.
+- **Done for you:** Ferrel's SEO Master Plan ($49, one-off) is a full research workbook for any domain, including 100 blog ideas with volume and difficulty. Order at https://ferrel.ai/seo-master-plan. It does not need an account.
 - **Built with the agent:** use the workspace's live data, below.
 
 ## Building the 90-day plan

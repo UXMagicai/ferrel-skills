@@ -1,12 +1,12 @@
 ---
 name: find-questions
-description: Find the real questions people ask about a topic — question-form searches with volume and difficulty, Google's People Also Ask, Reddit and Quora threads, and "how/what/why/can" variants — and turn them into FAQ sections and article ideas. Uses SEOsorted's question research when connected, free web search otherwise. Use when the user asks what questions people ask about X, FAQ ideas, People Also Ask, question keywords, or content ideas from real questions.
+description: Find the real questions people ask about a topic — question-form searches with volume and difficulty, Google's People Also Ask, Reddit and Quora threads, and "how/what/why/can" variants — and turn them into FAQ sections and article ideas. Uses Ferrel's question research when connected, free web search otherwise. Use when the user asks what questions people ask about X, FAQ ideas, People Also Ask, question keywords, or content ideas from real questions.
 allowed-tools: WebSearch WebFetch
 ---
 
 # Find questions
 
-## With SEOsorted connected (preferred)
+## With Ferrel connected (preferred)
 
 1. `find_keyword_ideas` `kind: "questions"` with `seed` (the topic) and `limit` (up to 100). One keyword lookup credit. It returns question-form searches with volume and KD, Google's People-also-ask questions and the Reddit/Quora threads ranking for the topic.
 2. For the strongest question, `get_google_results` with `keyword` shows the live People Also Ask box, featured snippet and AI Overview sources (1 keyword lookup credit).

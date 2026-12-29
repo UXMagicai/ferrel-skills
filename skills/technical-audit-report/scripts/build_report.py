@@ -285,7 +285,7 @@ ws.column_dimensions["A"].width = 34
 ws.column_dimensions["B"].width = 70
 ws["A1"] = f"{NAME} — Technical SEO Audit"
 ws["A1"].font = Font(bold=True, size=18, color=INK)
-ws["A2"] = f"Site: {BASE}   ·   Prepared by SEOsorted   ·   {date.today().strftime('%d %B %Y')}"
+ws["A2"] = f"Site: {BASE}   ·   Prepared by Ferrel   ·   {date.today().strftime('%d %B %Y')}"
 ws["A2"].font = Font(italic=True, color="666666")
 sev_counts = Counter(r[0] for r in issues)
 mob = [d.get("mobile", {}).get("scores", {}) for d in psi.values() if d.get("mobile", {}).get("scores")]

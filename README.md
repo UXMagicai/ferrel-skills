@@ -1,6 +1,6 @@
-# SEOsorted Skills
+# Ferrel Skills
 
-**SEO and AI-search visibility for your AI agent.** 36 agent skills plus the hosted [SEOsorted](https://seosorted.ai) MCP server: audit a site or any page, research keywords by volume and difficulty, read live Google results, check any domain's DR and backlinks, check cannibalization against Google's live results, generate and publish articles in your brand's voice, read Search Console, and track how often ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews cite you.
+**SEO and AI-search visibility for your AI agent.** 36 agent skills plus the hosted [Ferrel](https://ferrel.ai) MCP server: audit a site or any page, research keywords by volume and difficulty, read live Google results, check any domain's DR and backlinks, check cannibalization against Google's live results, generate and publish articles in your brand's voice, read Search Console, and track how often ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews cite you.
 
 Works with Claude Code, Claude Desktop and any agent that supports Agent Skills and remote MCP servers.
 
@@ -10,10 +10,10 @@ Works with Claude Code, Claude Desktop and any agent that supports Agent Skills 
 
 ```
 /plugin marketplace add UXMagicai/seosorted-skills
-/plugin install seosorted@seosorted
+/plugin install ferrel@seosorted
 ```
 
-Then run `/mcp`, choose **seosorted**, and sign in. A browser opens on seosorted.ai; pick the workspace (website) the agent should work on. No API key to paste.
+Then run `/mcp`, choose **ferrel**, and sign in. A browser opens on ferrel.ai; pick the workspace (website) the agent should work on. No API key to paste.
 
 **Skills only (any agent)**
 
@@ -21,16 +21,16 @@ Then run `/mcp`, choose **seosorted**, and sign in. A browser opens on seosorted
 npx skills add UXMagicai/seosorted-skills
 ```
 
-and add the MCP server yourself: `https://seosorted.ai/api/mcp` (streamable HTTP, OAuth 2.1). For headless use, send a workspace API key from Settings → API keys as `Authorization: Bearer sk_ss_live_…`.
+and add the MCP server yourself: `https://ferrel.ai/api/mcp` (streamable HTTP, OAuth 2.1). For headless use, send a workspace API key from Settings → API keys as `Authorization: Bearer sk_ss_live_…`.
 
-**No account?** The three free checks below work without one (and do more with one). Everything else needs a [SEOsorted](https://seosorted.ai) workspace.
+**No account?** The three free checks below work without one (and do more with one). Everything else needs a [Ferrel](https://ferrel.ai) workspace.
 
 ## Skills
 
 ### Core SEO loop
 | Skill | What it does |
 |---|---|
-| `seosorted` | Start here. Connects, reads the workspace, routes to the right skill in the right order |
+| `ferrel` | Start here. Connects, reads the workspace, routes to the right skill in the right order |
 | `seo-audit` | Technical and on-page audit with a prioritized fix list and fix tracking |
 | `keyword-research` | Ideas with volume, difficulty, CPC and intent, ranked quick win → long term |
 | `topic-clusters` | Pillar pages and supporting articles for topical authority |
@@ -100,7 +100,7 @@ and add the MCP server yourself: `https://seosorted.ai/api/mcp` (streamable HTTP
 
 ## How it works
 
-The skills hold the playbooks; the [SEOsorted MCP server](https://seosorted.ai/api/mcp) does the work against your workspace. Writing uses SEOsorted's own pipeline — your brand voice, image style presets, research with citations and internal links — so your agent spends its effort on choosing the right targets and checking the results.
+The skills hold the playbooks; the [Ferrel MCP server](https://ferrel.ai/api/mcp) does the work against your workspace. Writing uses Ferrel's own pipeline — your brand voice, image style presets, research with citations and internal links — so your agent spends its effort on choosing the right targets and checking the results.
 
 The server has 100 tools, and each one does one job. In Claude there are 97: the three that make images with AI are not offered, and articles started from Claude are written without AI images.
 
@@ -117,9 +117,9 @@ The server has 100 tools, and each one does one job. In Claude there are 97: the
 | AI search | `get_ai_visibility`, `add_tracked_prompts`, `remove_tracked_prompt`, `update_ai_scan_settings`, `start_ai_scan`, `get_ai_readiness`, `get_ai_citations`, `refresh_ai_checks`, `get_ai_bot_traffic` |
 | YouTube | `get_video_plan`, `generate_video_topics`, `add_video_topic`, `update_video_topic`, `delete_video_topics`, `set_inspiration_channels`, `list_video_scripts`, `get_video_script`, `write_video_script`, `update_video_script`, `revise_video_script`, `duplicate_video_script`, `delete_video_script`, `get_my_channel`, `run_channel_analysis`, `update_channel_video`, `research_youtube_keywords`, `search_youtube`, `get_youtube_video`, `audit_youtube_channel`, `find_youtube_videos_cited_by_ai` |
 
-Options and costs for each: [tools.md](skills/seosorted/references/tools.md).
+Options and costs for each: [tools.md](skills/ferrel/references/tools.md).
 
-Credits follow your SEOsorted plan; tools report what is left before you spend it. Anything that publishes, deletes or changes something outside SEOsorted asks for confirmation first; outreach is drafted, never sent.
+Credits follow your Ferrel plan; tools report what is left before you spend it. Anything that publishes, deletes or changes something outside Ferrel asks for confirmation first; outreach is drafted, never sent.
 
 ## Contributing
 
@@ -134,7 +134,7 @@ MIT — see [LICENSE](LICENSE).
 `chatgpt/` holds the manifest (`plugin.json`), the MCP sign-in config (`mcp.json`) and the icons for the ChatGPT plugin directory. Build the upload ZIP with:
 
 ```bash
-node scripts/build-chatgpt.mjs   # → dist/seosorted-chatgpt.zip
+node scripts/build-chatgpt.mjs   # → dist/ferrel-chatgpt.zip
 ```
 
 Upload it at https://platform.openai.com/plugins. Bump `version` in `chatgpt/plugin.json` for every new upload.

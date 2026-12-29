@@ -1,6 +1,6 @@
 ---
 name: cannibalization-check
-description: Detect keyword cannibalization by comparing Google's live top-10 results with SEOsorted, before writing new content or when two pages compete. Use when the user asks about cannibalization, duplicate content, two pages competing for the same keyword, whether to merge articles, or before generating a batch of new articles.
+description: Detect keyword cannibalization by comparing Google's live top-10 results with Ferrel, before writing new content or when two pages compete. Use when the user asks about cannibalization, duplicate content, two pages competing for the same keyword, whether to merge articles, or before generating a batch of new articles.
 ---
 
 # Cannibalization check

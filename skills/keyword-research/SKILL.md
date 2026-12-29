@@ -1,6 +1,6 @@
 ---
 name: keyword-research
-description: Find SEO keywords with real search volume, keyword difficulty, CPC and intent using SEOsorted, and rank them by opportunity (quick win, high, long-term). Use when the user asks for keyword research, keyword ideas, what to write about, search volume, keyword difficulty, low-competition keywords, or wants to grow impressions/traffic with new content.
+description: Find SEO keywords with real search volume, keyword difficulty, CPC and intent using Ferrel, and rank them by opportunity (quick win, high, long-term). Use when the user asks for keyword research, keyword ideas, what to write about, search volume, keyword difficulty, low-competition keywords, or wants to grow impressions/traffic with new content.
 ---
 
 # Keyword research

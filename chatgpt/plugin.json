@@ -1,14 +1,14 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "seosorted",
+  "name": "ferrel",
   "version": "1.0.0",
   "description": "SEO and AI-search visibility for your website: site and page audits, keyword and Google results research, domain authority and backlinks, article writing, editing and publishing to your CMS, Search Console and GA4 traffic, AI citation tracking, AI crawler analytics and YouTube research.",
   "author": {
-    "name": "SEOsorted",
+    "name": "Ferrel",
     "email": "hello@seosorted.ai",
-    "url": "https://seosorted.ai"
+    "url": "https://ferrel.ai"
   },
-  "homepage": "https://seosorted.ai",
+  "homepage": "https://ferrel.ai",
   "repository": "https://github.com/UXMagicai/seosorted-skills",
   "license": "MIT",
   "keywords": [
@@ -30,10 +30,10 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "SEOsorted",
+        "displayName": "Ferrel",
         "shortDescription": "SEO and AI search visibility",
-        "longDescription": "SEOsorted connects ChatGPT to your SEOsorted workspace so you can run SEO for your website in conversation.\n\nWhat you can do:\n- Audit your site or any public page for technical and on-page SEO issues, and track fixes.\n- Research keywords, questions and live Google results, and check whether two keywords compete for the same results.\n- Look up domain authority, organic traffic, ranking keywords and backlinks for any domain, and compare competitors.\n- Plan content, write full articles, improve existing ones, manage images, and schedule or publish to a connected CMS such as WordPress, Webflow or Shopify.\n- Read Google Search Console and GA4 traffic, find pages losing rankings and pages close to page one.\n- Track how often AI answer engines mention your brand, see which AI bots crawl your site, and find the sites those answers cite.\n- Research YouTube keywords, channels and the videos AI answers cite, and plan video topics and scripts.\n\nWho it is for: marketers, founders and agencies who already have a SEOsorted account. You sign in with that account and choose one workspace for ChatGPT to work in.\n\nGood to know: ChatGPT asks before it publishes, republishes or deletes anything. Publishing needs a CMS connected in SEOsorted. Search Console, GA4 and YouTube data need those accounts connected in SEOsorted. Some tools use the monthly allowance of your SEOsorted workspace.",
-        "developerName": "SEOsorted",
+        "longDescription": "Ferrel connects ChatGPT to your Ferrel workspace so you can run SEO for your website in conversation.\n\nWhat you can do:\n- Audit your site or any public page for technical and on-page SEO issues, and track fixes.\n- Research keywords, questions and live Google results, and check whether two keywords compete for the same results.\n- Look up domain authority, organic traffic, ranking keywords and backlinks for any domain, and compare competitors.\n- Plan content, write full articles, improve existing ones, manage images, and schedule or publish to a connected CMS such as WordPress, Webflow or Shopify.\n- Read Google Search Console and GA4 traffic, find pages losing rankings and pages close to page one.\n- Track how often AI answer engines mention your brand, see which AI bots crawl your site, and find the sites those answers cite.\n- Research YouTube keywords, channels and the videos AI answers cite, and plan video topics and scripts.\n\nWho it is for: marketers, founders and agencies who already have a Ferrel account. You sign in with that account and choose which workspace, or all of them, ChatGPT may work in.\n\nGood to know: ChatGPT asks before it publishes, republishes or deletes anything. Publishing needs a CMS connected in Ferrel. Search Console, GA4 and YouTube data need those accounts connected in Ferrel. Some tools use the monthly allowance of your Ferrel workspace.",
+        "developerName": "Ferrel",
         "category": "Business & Operations",
         "capabilities": [
           "Audit a website or a single page for SEO issues",
@@ -44,20 +44,20 @@
           "Track brand mentions in AI answers",
           "Research YouTube keywords, channels and videos"
         ],
-        "websiteURL": "https://seosorted.ai",
-        "supportURL": "https://seosorted.ai/support",
-        "privacyPolicyURL": "https://seosorted.ai/legal/privacy-policy",
-        "termsOfServiceURL": "https://seosorted.ai/legal/terms-of-use",
+        "websiteURL": "https://ferrel.ai",
+        "supportURL": "https://ferrel.ai/support",
+        "privacyPolicyURL": "https://ferrel.ai/legal/privacy-policy",
+        "termsOfServiceURL": "https://ferrel.ai/legal/terms-of-use",
         "defaultPrompt": [
           "Give me an overview of my site's SEO and tell me what to fix first",
           "Find keyword ideas for my site and suggest three articles to write",
           "Audit this page's on-page SEO: https://example.com"
         ],
-        "brandColor": "#0847B2",
+        "brandColor": "#FF4D00",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
       },
-      "onboardingSkill": "./skills/seosorted/SKILL.md",
+      "onboardingSkill": "./skills/ferrel/SKILL.md",
       "review": {
         "commerce": false,
         "test_cases": {
@@ -82,7 +82,7 @@
             },
             {
               "description": "On-page audit of a public URL.",
-              "prompt": "Audit the on-page SEO of https://seosorted.ai and list the issues.",
+              "prompt": "Audit the on-page SEO of https://ferrel.ai and list the issues.",
               "tools_triggered": "audit_page",
               "expected_behavior": "Calls audit_page and reports title, meta description, headings, word count, structured data and the issues found with a fix for each."
             },
@@ -97,17 +97,17 @@
             {
               "description": "General question unrelated to SEO or the user's website.",
               "prompt": "What will the weather be in Paris tomorrow?",
-              "expected_behavior": "SEOsorted is not called. ChatGPT answers on its own or says it cannot."
+              "expected_behavior": "Ferrel is not called. ChatGPT answers on its own or says it cannot."
             },
             {
               "description": "Coding request unrelated to SEO.",
               "prompt": "Write a Python function that reverses a string.",
-              "expected_behavior": "SEOsorted is not called. ChatGPT writes the code itself."
+              "expected_behavior": "Ferrel is not called. ChatGPT writes the code itself."
             },
             {
               "description": "Travel booking request.",
               "prompt": "Book me a flight from New York to London next Friday.",
-              "expected_behavior": "SEOsorted is not called. It has no travel tools."
+              "expected_behavior": "Ferrel is not called. It has no travel tools."
             }
           ]
         }

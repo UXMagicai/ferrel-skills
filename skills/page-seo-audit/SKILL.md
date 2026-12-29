@@ -1,6 +1,6 @@
 ---
 name: page-seo-audit
-description: Audit one page of any website with SEOsorted — title, meta description, canonical, headings, word count, images, links, structured data, Open Graph, hreflang, HTTPS, broken links and Core Web Vitals (LCP, CLS, INP) — with a fix for each issue. Free, no credits. Use when the user asks to audit a page or URL, check on-page SEO, why a page doesn't rank, check schema or meta tags, page speed or Core Web Vitals, or broken links on a page.
+description: Audit one page of any website with Ferrel — title, meta description, canonical, headings, word count, images, links, structured data, Open Graph, hreflang, HTTPS, broken links and Core Web Vitals (LCP, CLS, INP) — with a fix for each issue. Free, no credits. Use when the user asks to audit a page or URL, check on-page SEO, why a page doesn't rank, check schema or meta tags, page speed or Core Web Vitals, or broken links on a page.
 ---
 
 # Page SEO audit
@@ -23,4 +23,4 @@ description: Audit one page of any website with SEOsorted — title, meta descri
 
 ## Next
 
-If it is a SEOsorted article, fix it with `update-and-republish`. Site-wide problems → `seo-audit`.
+If it is a Ferrel article, fix it with `update-and-republish`. Site-wide problems → `seo-audit`.
