@@ -5,31 +5,35 @@ description: Read and change how SEOsorted writes, illustrates and publishes for
 
 # Site settings
 
-All through `manage_site_settings`. Reading is free; changes apply to new drafts, not to articles already written.
+Reading is free; changes apply to new drafts, not to articles already written.
 
 ## Read
 
-- `operation: "get"` — business profile, brand voice, article defaults, media settings, publishing defaults and connected integrations.
-- `operation: "image_presets"` — built-in image styles and the workspace's custom presets, with the defaults marked.
+- `get_site_settings` — business profile, brand voice, article defaults, media settings, publishing defaults and connected integrations.
+- `list_image_presets` — built-in image styles and the workspace's custom presets, with the default marked.
 
 ## Change article and publishing defaults (ADMIN)
 
-`operation: "update"` with `settings` containing only the keys to change (null clears a value). Common ones:
+`update_site_settings` with `settings` containing only the keys to change (null clears a value). Common ones:
 - Writing: `defaultLength` (auto, short, medium, long, comprehensive), `defaultTone`, `defaultPerspective`, `defaultVoicePreset`, `defaultAiModel`, `defaultResearchDepth`, `defaultInternalLinksPerArticle`, `tocEnabled`, `ctaEnabled`, `globalArticleInstructions`.
 - Media: `defaultGenerateFeaturedImage`, `defaultGenerateInArticleImages`, `titleBasedFeaturedImage`, `brandColor`, `defaultEmbedYoutubeVideos`, `youtubeMode`, `youtubeChannelUrl`.
-- Publishing: `defaultPublishIntegrationId` (id from `get`), `blogPathPrefix`, `autoPublishEnabled` (paid plans).
+- Publishing: `defaultPublishIntegrationId` (id from `get_site_settings`), `blogPathPrefix`.
 
-Show the before and after and get a yes. Turning on `autoPublishEnabled` means every finished article goes live without review — confirm that explicitly.
+Show the before and after and get a yes.
+
+## Auto-publish and Autopilot (ADMIN)
+
+`set_auto_publishing` with `autoPublishEnabled` or `autopilotEnabled` (and the Autopilot limits), plus `confirm: true`. Paid plans only. Turning on `autoPublishEnabled` means every finished article goes live without review; Autopilot also rewrites and republishes live articles by itself. Explain that and get an explicit yes before setting `confirm`.
 
 ## Image styles
 
-- `operation: "preview_image_preset"` with `prompt` — renders one sample (EDITOR, paid plan; no article credit).
-- `operation: "create_image_preset"` with `name`, `prompt`, `kind` (`REGULAR` or `FEATURED`) and optional reference `samples`; `"update_image_preset"` with `preset_id`.
-- `operation: "set_default_image_preset"` with `preset_id` (custom id or SKETCH, WATERCOLOR, REALISTIC, ILLUSTRATION, BRAND_TEXT) and `target` (`article` or `featured`) (ADMIN).
-- `operation: "delete_image_preset"` needs `confirm: true` — only after the user agrees; anything using it falls back to the default.
+- `preview_image_preset` with `prompt` — renders one AI sample (EDITOR, paid plan; no article credit; not offered in Claude).
+- `create_image_preset` with `name`, `prompt` and optional reference `samples`, or `copy_from` to start from a built-in style; `update_image_preset` with `preset_id`.
+- To change the default style: `update_site_settings` with `settings: {defaultImageStylePreset}` set to a custom id or SKETCH, WATERCOLOR, REALISTIC, ILLUSTRATION, BRAND_TEXT (ADMIN).
+- `delete_image_preset` needs `confirm: true` — only after the user agrees; anything using it falls back to the default.
 
 ## Other
 
-- `operation: "detect_brand_color"` reads the color from the website; `save: true` stores it.
-- `operation: "reanalyze_profile"` re-crawls the site and rewrites the business profile (background job; poll `check_job_status`).
+- `analyze_brand` `kind: "color"` reads the color from the website; save it with `update_site_settings` `brandColor`.
+- `refresh_business_profile` re-crawls the site and rewrites the business profile (background job; poll `check_job_status`).
 - Brand voice → `brand-voice-setup`.

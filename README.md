@@ -35,7 +35,7 @@ and add the MCP server yourself: `https://seosorted.ai/api/mcp` (streamable HTTP
 | `keyword-research` | Ideas with volume, difficulty, CPC and intent, ranked quick win → long term |
 | `topic-clusters` | Pillar pages and supporting articles for topical authority |
 | `cannibalization-check` | Compares Google's live top 10 so you never write two pages for one query |
-| `write-article` | One article: research, citations, internal links, preset-style images, meta |
+| `write-article` | One article: research, citations, internal links, images, meta |
 | `bulk-content-run` | 10–100+ articles, prioritized, deduplicated, overlap-checked, paced |
 | `content-calendar` | Calendar, destinations, failed deliveries, content ideas and scheduling |
 | `publish-to-cms` | Publish or republish to WordPress, Webflow, Shopify, Strapi, Ghost, HubSpot, Notion or a webhook |
@@ -46,7 +46,7 @@ and add the MCP server yourself: `https://seosorted.ai/api/mcp` (streamable HTTP
 | Skill | What it does |
 |---|---|
 | `ai-visibility-tracker` | Share of voice in ChatGPT, Claude, Perplexity, Gemini and AI Overviews, plus AI readiness |
-| `ai-citation-outreach` | The sites AI engines cite for your buyer questions, with contacts to pitch |
+| `ai-citation-outreach` | The sites AI engines cite for your buyer questions, and whether each can be contacted |
 | `ai-crawler-analytics` | Which AI bots crawl you, what they read, which missing pages they request |
 | `youtube-citation-strategy` | Videos AI engines cite for your topics, a plan to beat them, and scripts |
 | `youtube-creator-outreach` | Creators worth partnering with, chosen by AI citations and vetted with live stats |
@@ -102,37 +102,22 @@ and add the MCP server yourself: `https://seosorted.ai/api/mcp` (streamable HTTP
 
 The skills hold the playbooks; the [SEOsorted MCP server](https://seosorted.ai/api/mcp) does the work against your workspace. Writing uses SEOsorted's own pipeline — your brand voice, image style presets, research with citations and internal links — so your agent spends its effort on choosing the right targets and checking the results.
 
-| MCP tool | Used for |
+The server has 100 tools, and each one does one job. In Claude there are 97: the three that make images with AI are not offered, and articles started from Claude are written without AI images.
+
+| Job | MCP tools |
 |---|---|
-| `get_site_overview` | Site, connections, content state, credits |
-| `manage_site_settings` | Brand voice, article defaults, image styles, publishing defaults |
-| `get_content_ideas` | Content ideas, onboarding topic opportunities, briefs |
-| `research_keywords` | Ideas, metrics, questions, save, list |
-| `check_keyword_overlap` | SERP-overlap test |
-| `check_google_results` | Live Google results and rank checks for any keyword and domain |
-| `analyze_any_domain` | DR, traffic, keywords, pages, backlinks, compare and keyword gap for any domain |
-| `audit_my_site` | Start an audit, read the report, track fixes |
-| `audit_any_page` | On-page audit, links, robots.txt, sitemap and speed for any URL |
-| `manage_articles` | List, read, draft, suggest titles, edit |
-| `write_articles` | Generate one or many, track or cancel runs |
-| `improve_article` | Health score, recommendations, meta, links, rewrites |
-| `manage_article_images` | Regenerate featured images, add section images |
-| `delete_article` | Permanent deletion (asks for confirmation) |
-| `publish_articles` | Schedule, publish, republish (asks for confirmation) |
-| `get_publishing_calendar` | Calendar, destinations, delivery attempts |
-| `check_job_status` | Poll long-running work |
-| `get_search_traffic` | Search Console and GA4 views, what changed, KPIs |
-| `track_ai_search_visibility` | Prompts, scans, share of voice, AI readiness, citations |
-| `get_ai_bot_traffic` | AI bot visits and missing pages |
-| `manage_competitors` | Competitors, backlink profile, backlink gap |
-| `write_comparison_page` | Comparison pages |
-| `build_backlinks` | Backlinks, anchors, new/lost, reclaim, link intersect, pitch drafts |
-| `find_backlink_prospects` | AI-cited sites and their contacts |
-| `research_youtube` | YouTube keywords, outliers, trending, channels, video details, titles |
-| `analyze_any_youtube_channel` | YouTube SEO audit of any channel or video |
-| `manage_my_youtube_channel` | The connected channel's analysis and videos |
-| `plan_youtube_videos` | YouTube strategy, topics, creator targets, scripts |
-| `find_youtube_videos_cited_by_ai` | AI-cited videos and transcripts |
+| Workspaces and settings | `list_workspaces`, `get_site_overview`, `check_job_status`, `get_site_settings`, `update_site_settings`, `set_auto_publishing`, `analyze_brand`, `refresh_business_profile` |
+| Articles | `list_articles`, `get_article`, `create_article_draft`, `write_articles`, `cancel_article_writing`, `update_article`, `review_article`, `suggest_article_changes`, `rewrite_article`, `save_author_answers`, `suggest_titles`, `delete_article` |
+| Images | `list_article_images`, `set_stock_featured_image`, `generate_featured_image`, `generate_article_image`, `list_image_presets`, `create_image_preset`, `update_image_preset`, `delete_image_preset`, `preview_image_preset` |
+| Planning and publishing | `list_content_ideas`, `generate_content_ideas`, `write_content_brief`, `get_publishing_calendar`, `schedule_article`, `unschedule_article`, `publish_article`, `update_live_article` |
+| Custom pages | `get_custom_page_plan`, `scan_site_for_pages`, `set_page_structure`, `add_custom_pages`, `remove_custom_pages`, `build_custom_pages` |
+| Keywords, competitors and Google results | `find_keyword_ideas`, `get_keyword_metrics`, `check_keyword_overlap`, `list_saved_keywords`, `save_keywords`, `update_saved_keyword`, `delete_saved_keywords`, `list_competitors`, `add_competitor`, `update_competitor`, `remove_competitor`, `analyze_domain`, `compare_domains`, `get_google_results`, `check_google_rankings` |
+| Audits and traffic | `start_site_audit`, `get_site_audit`, `update_audit_issue`, `audit_page`, `get_search_traffic`, `get_website_traffic`, `get_performance_summary` |
+| Backlinks | `get_backlinks`, `find_broken_backlinks`, `find_backlink_gaps`, `find_backlink_prospects`, `draft_outreach_email` |
+| AI search | `get_ai_visibility`, `add_tracked_prompts`, `remove_tracked_prompt`, `update_ai_scan_settings`, `start_ai_scan`, `get_ai_readiness`, `get_ai_citations`, `refresh_ai_checks`, `get_ai_bot_traffic` |
+| YouTube | `get_video_plan`, `generate_video_topics`, `add_video_topic`, `update_video_topic`, `delete_video_topics`, `set_inspiration_channels`, `list_video_scripts`, `get_video_script`, `write_video_script`, `update_video_script`, `revise_video_script`, `duplicate_video_script`, `delete_video_script`, `get_my_channel`, `run_channel_analysis`, `update_channel_video`, `research_youtube_keywords`, `search_youtube`, `get_youtube_video`, `audit_youtube_channel`, `find_youtube_videos_cited_by_ai` |
+
+Options and costs for each: [tools.md](skills/seosorted/references/tools.md).
 
 Credits follow your SEOsorted plan; tools report what is left before you spend it. Anything that publishes, deletes or changes something outside SEOsorted asks for confirmation first; outreach is drafted, never sent.
 

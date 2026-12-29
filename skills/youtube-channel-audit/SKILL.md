@@ -7,20 +7,20 @@ description: Audit the YouTube SEO of any public channel or video with SEOsorted
 
 ## Any public channel or video
 
-1. `analyze_any_youtube_channel` with `channel` (URL, @handle or UC… id) and `sample` (5–50 recent uploads, default 30). Returns subscribers, median and average views, engagement, upload cadence, Shorts share, the five most-viewed videos, a per-video metadata audit and channel-wide pass rates. Free.
+1. `audit_youtube_channel` with `channel` (URL, @handle or UC… id) and `sample` (5–50 recent uploads, default 30). Returns subscribers, median and average views, engagement, upload cadence, Shorts share, the five most-viewed videos, a per-video metadata audit and channel-wide pass rates. Free.
 2. Add `target_keyword` for keyword checks in title, description opening and tags.
-3. `profile: true` adds an AI read of content mix, tone and recurring topics — 1 keyword lookup; ask first.
+3. `ai_profile: true` adds an AI read of content mix, tone and recurring topics — 1 keyword lookup; ask first.
 4. Individual videos: `videos` (up to 10 URLs or ids) instead of `channel`; with 5 or fewer, captions are read to check whether the keyword is spoken in the opening (`transcripts: false` skips that).
-5. Fuller stats: `research_youtube` `operation: "channel_stats"` with `channel` (free) — uploads in the last 30/90 days and recent videos.
+5. Fuller stats: `audit_youtube_channel` `view: "stats"` with `channel` (free) — uploads in the last 30/90 days and recent videos.
 
 Checks cover title length, description length, whether the first 150 characters restate the title, tag count, chapters on videos over 3 minutes.
 
 ## The workspace's own channel
 
-`manage_my_youtube_channel` `operation: "analysis"` (stored analysis) and `"published"` (videos with views, AI-answer citation counts and 30-day change). `"run_analysis"` refreshes it in the background (no metered credits). `"update_video"` only changes SEOsorted's records, never YouTube.
+`get_my_channel` `view: "analysis"` (stored analysis) and `view: "videos"` (videos with views, AI-answer citation counts and 30-day change). `run_channel_analysis` refreshes it in the background (no metered credits). `update_channel_video` only changes SEOsorted's records, never YouTube.
 
 ## Output
 
 Scorecard: stats, cadence, pass rate per check. Then the 5 highest-impact fixes with the videos they apply to, and for a competitor, what they do better.
 
-Compare with `find_youtube_videos_cited_by_ai` to see which videos AI answers cite instead.
+Compare with `find_youtube_videos_cited_by_ai` to see which videos AI answers cite instead (1 keyword lookup per search).

@@ -53,7 +53,7 @@ Free checks (work without an account, better with one): `technical-seo-check`, `
 - "Are we showing up in ChatGPT" → `ai-visibility-tracker`; "get us mentioned" → `ai-citation-outreach`.
 - "Fix / edit / update this article" → `update-and-republish`. "Check this URL" → `page-seo-audit`.
 - "What's the DR of…" → `domain-authority-check`. "Who ranks for…" / "where do we rank" → `serp-analysis`.
-- Anything that publishes, schedules, deletes, or spends credits: state what will happen and the credits it uses, and get a yes first. Tools that change things outside SEOsorted require `confirm: true`; set it only after the user agrees, and use `dryRun: true` to preview.
+- Anything that publishes, schedules, deletes, or spends credits: state what will happen and the credits it uses, and get a yes first. Tools that change things outside SEOsorted require `confirm: true`; set it only after the user agrees, and use `dryRun: true` to preview where the tool has it.
 
 ## Ground rules for every skill
 
