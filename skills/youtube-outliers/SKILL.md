@@ -9,12 +9,12 @@ An outlier beat its own channel's normal by a wide margin, so the topic, title o
 
 ## Steps
 
-1. **Outliers for a topic:** `research_youtube` `operation: "outliers"` with `query`, `multiplier` (default 3; 5–10 for stricter) and `limit` (up to 50). 1 keyword lookup credit.
-2. **Outliers within a channel:** same operation with `channel` (URL, @handle or UC… id) instead of `query`. Free.
-3. **Trending:** `operation: "trending"` with `country` and optional `category_id` (e.g. 26 Howto & Style, 27 Education, 28 Science & Technology). Free.
-4. **Why it worked:** for the top 3–5, `operation: "video_details"` with `video`, `comments: 10–20` and `transcript: true` (free). Note the title pattern, thumbnail promise, hook in the first 30 seconds, length, and what commenters ask for.
+1. **Outliers for a topic:** `search_youtube` `find: "popular"` with `query`, `multiplier` (default 3; 5–10 for stricter) and `limit` (up to 50). 1 keyword lookup credit.
+2. **Outliers within a channel:** same call with `channel` (URL, @handle or UC… id) instead of `query`. Free.
+3. **Trending:** `search_youtube` `find: "trending"` with `country` and optional `category_id` (e.g. 26 Howto & Style, 27 Education, 28 Science & Technology). Free.
+4. **Why it worked:** for the top 3–5, `get_youtube_video` with `video`, `comments: 10–20` and `transcript: true` (free). Note the title pattern, thumbnail promise, hook in the first 30 seconds, length, and what commenters ask for.
 
-Free operations are capped at 300 YouTube lookups per workspace per hour.
+Free lookups are capped at 300 YouTube lookups per workspace per hour.
 
 ## Output
 
@@ -22,4 +22,4 @@ A table: video, channel, views, multiple of channel median, age, length, title p
 
 ## Next
 
-Turn ideas into topics and scripts with `plan_youtube_videos` (see `youtube-citation-strategy`); size their search demand with `youtube-keyword-research`.
+Turn ideas into topics and scripts with `add_video_topic` and `write_video_script` (see `youtube-citation-strategy`); size their search demand with `youtube-keyword-research`.

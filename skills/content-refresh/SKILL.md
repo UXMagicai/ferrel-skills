@@ -13,16 +13,16 @@ Pages that already rank on page 2 have authority. Moving them up is usually fast
    - `view: "opportunities"` — query/page pairs ranking 8–20, ranked by clicks a top position would add.
    - `view: "decaying"` — articles whose average position fell 3+ places.
    - `view: "top_pages"` — page-one queries whose CTR is well below the benchmark (title and description worth rewriting).
-   - `view: "content_performance"` (needs GA4) — articles whose sessions fell 30%+.
-   If there is no Search Console data, stop and explain how to connect it. All views are free.
+   - `get_website_traffic` `view: "articles"` instead (needs GA4) — articles whose sessions fell 30%+.
+   If there is no Search Console data, stop and explain how to connect it. All of these are free.
 2. Pick 3–10 pages with the most impressions at risk or within reach.
 
 ## 2. Diagnose each page
 
 1. `get_search_traffic` `view: "page"` with `page_url` — its queries and position changes.
-2. Find the SEOsorted article: `manage_articles` `operation: "list"` with `search`, then `operation: "get"` with `article_id`.
-3. `improve_article` `operation: "health"` (score, failing checks, 30-day clicks and queries) and `operation: "recommendations"` (prioritised fixes). Free.
-4. `check_google_results` `operation: "results"` with the top query (1 keyword lookup credit) — what now ranks above it and which SERP features (AI Overview, People Also Ask) it competes with.
+2. Find the SEOsorted article: `list_articles` with `search`, then `get_article` with `article_id`.
+3. `review_article` `view: "score"` (score, failing checks, 30-day clicks and queries) and `view: "fixes"` (prioritised fixes). Free.
+4. `get_google_results` with the top query (1 keyword lookup credit) — what now ranks above it and which SERP features (AI Overview, People Also Ask) it competes with.
 5. Diagnose with evidence:
    - Ranks for queries the page barely covers → add a section answering them.
    - High impressions, low CTR at a good position → new title and meta description around the top query.
@@ -33,7 +33,7 @@ Pages that already rank on page 2 have authority. Moving them up is usually fast
 
 Write a concrete plan per page: new title/meta (within 60 / 160 characters), sections to add with the query each targets, facts to update with sources. Show it and get a yes.
 
-Apply with `update-and-republish`: `improve_article` (`suggest_meta` with `apply: true`, `rewrite`, `suggest_links`), `manage_articles` `operation: "update"` for title, body or meta, then `publish_articles` `operation: "republish"` with `confirm: true` — only after the user approves pushing it live. None of the edits use article credits.
+Apply with `update-and-republish`: `suggest_article_changes` (`kind: "meta"` or `"links"`) for ideas, `rewrite_article` for a passage, `update_article` to save title, body or meta, then `update_live_article` with `confirm: true` — only after the user approves pushing it live. None of the edits use article credits.
 
 Non-SEOsorted pages are edited in the user's CMS; hand over the plan.
 

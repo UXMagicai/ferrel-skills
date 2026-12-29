@@ -9,7 +9,7 @@ description: Find SEO keywords with real search volume, keyword difficulty, CPC 
 
 1. `get_site_overview` for the business, market and what already exists (saved keywords by bucket, articles).
 2. Pick 3–8 seeds from the business: core product terms, problems the customer has, the categories competitors rank for. Ask the user for seeds only if the business is unclear.
-3. `research_keywords` `operation: "ideas"` per seed (each call uses one keyword-lookup credit). Collect results.
+3. `find_keyword_ideas` per seed (each call uses one keyword-lookup credit). Collect results.
 4. Filter hard:
    - Drop navigational terms (brand names of others, "login", "near me" for non-local businesses), off-topic matches and anything the business cannot credibly write about.
    - Drop ideas flagged `hasArticle` — the site already targets them.
@@ -23,7 +23,7 @@ A table: keyword, volume, KD, bucket, intent, suggested content type (guide, how
 
 ## Then
 
-- Offer to save the shortlist: `research_keywords` `operation: "save"` (EDITOR role).
+- Offer to save the shortlist: `save_keywords` (EDITOR role, one keyword-lookup credit).
 - Before writing anything, run `cannibalization-check` on the shortlist — keyword similarity is not the same as Google treating two queries as one.
 - Group into clusters with `topic-clusters` when there are more than ~15 targets.
 

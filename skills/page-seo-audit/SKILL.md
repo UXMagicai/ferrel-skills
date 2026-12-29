@@ -5,14 +5,14 @@ description: Audit one page of any website with SEOsorted — title, meta descri
 
 # Page SEO audit
 
-`audit_any_page` checks any public URL live. No credits are used; calls are rate-limited per workspace. Only the HTML is fetched — JavaScript is not executed.
+`audit_page` checks any public URL live. No credits are used; calls are rate-limited per workspace. Only the HTML is fetched — JavaScript is not executed.
 
 ## Steps
 
-1. `audit_any_page` `operation: "audit"` with `url` — title, meta description, canonical, meta robots, lang, viewport, H1s and heading outline, word count, images missing alt or dimensions, link counts, JSON-LD and microdata with parse errors, Open Graph and Twitter tags, hreflang, HTTPS and mixed content, and the site-audit issues for the page, each with a fix.
-2. `operation: "speed"` with `url` — PageSpeed mobile score and LCP, CLS, INP (field data when Google has it, otherwise a lab run).
-3. `operation: "links"` with `url` — status of up to 50 links on the page; broken ones flagged.
-4. If the page should rank for a keyword, `check_google_results` `operation: "results"` with that `keyword` (1 keyword lookup credit) to compare with what ranks.
+1. `audit_page` `check: "seo"` with `url` — title, meta description, canonical, meta robots, lang, viewport, H1s and heading outline, word count, images missing alt or dimensions, link counts, JSON-LD and microdata with parse errors, Open Graph and Twitter tags, hreflang, HTTPS and mixed content, and the site-audit issues for the page, each with a fix.
+2. `check: "speed"` with `url` — PageSpeed mobile score and LCP, CLS, INP (field data when Google has it, otherwise a lab run).
+3. `check: "links"` with `url` — status of up to 50 links on the page; broken ones flagged.
+4. If the page should rank for a keyword, `get_google_results` with that `keyword` (1 keyword lookup credit) to compare with what ranks.
 
 ## Output
 
