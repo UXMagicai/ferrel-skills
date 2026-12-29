@@ -1,6 +1,6 @@
 ---
 name: youtube-channel-audit
-description: Audit the YouTube SEO of any public channel or video with SEOsorted — channel stats, upload cadence, engagement, top videos, and a per-video metadata audit (title, description, tags, chapters, captions, keyword placement) with pass rates — or review the workspace's own connected channel. Use when the user asks to audit a YouTube channel, review video SEO or metadata, benchmark a competitor channel, or check why videos don't get found.
+description: Audit the YouTube SEO of any public channel or video with Ferrel — channel stats, upload cadence, engagement, top videos, and a per-video metadata audit (title, description, tags, chapters, captions, keyword placement) with pass rates — or review the workspace's own connected channel. Use when the user asks to audit a YouTube channel, review video SEO or metadata, benchmark a competitor channel, or check why videos don't get found.
 ---
 
 # YouTube channel audit
@@ -17,7 +17,7 @@ Checks cover title length, description length, whether the first 150 characters 
 
 ## The workspace's own channel
 
-`get_my_channel` `view: "analysis"` (stored analysis) and `view: "videos"` (videos with views, AI-answer citation counts and 30-day change). `run_channel_analysis` refreshes it in the background (no metered credits). `update_channel_video` only changes SEOsorted's records, never YouTube.
+`get_my_channel` `view: "analysis"` (stored analysis) and `view: "videos"` (videos with views, AI-answer citation counts and 30-day change). `run_channel_analysis` refreshes it in the background (no metered credits). `update_channel_video` only changes Ferrel's records, never YouTube.
 
 ## Output
 

@@ -1,6 +1,6 @@
 ---
 name: brand-voice-setup
-description: Define a website's brand voice, tone, audience and writing rules so every SEOsorted-generated article sounds like the brand, by analysing the site's best existing pages, and save it to the workspace. Use when the user asks to set up brand voice, writing style, tone of voice, content guidelines, or says generated articles don't sound like them — and before any bulk content run.
+description: Define a website's brand voice, tone, audience and writing rules so every Ferrel-generated article sounds like the brand, by analysing the site's best existing pages, and save it to the workspace. Use when the user asks to set up brand voice, writing style, tone of voice, content guidelines, or says generated articles don't sound like them — and before any bulk content run.
 ---
 
 # Brand voice setup

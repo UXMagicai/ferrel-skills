@@ -1,6 +1,6 @@
 ---
 name: competitor-analysis
-description: Analyze SEO competitors with SEOsorted — side-by-side Domain Rating, traffic, ranking keywords and links, keyword gaps, who ranks for the money keywords on Google today, audit benchmarks, backlink gaps and AI share of voice — and turn them into a plan. Use when the user asks who their SEO competitors are, how they compare, why competitors outrank them, competitor traffic or keywords, or a competitive SEO analysis.
+description: Analyze SEO competitors with Ferrel — side-by-side Domain Rating, traffic, ranking keywords and links, keyword gaps, who ranks for the money keywords on Google today, audit benchmarks, backlink gaps and AI share of voice — and turn them into a plan. Use when the user asks who their SEO competitors are, how they compare, why competitors outrank them, competitor traffic or keywords, or a competitive SEO analysis.
 ---
 
 # Competitor analysis

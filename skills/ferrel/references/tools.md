@@ -1,4 +1,4 @@
-# SEOsorted MCP tools
+# Ferrel MCP tools
 
 100 tools, each doing one job. All of them act on the workspace chosen at sign-in. If the user connected all their workspaces, every tool except `list_workspaces` also takes an optional `workspace` (id, website domain or name). Long operations return a job id; poll with `check_job_status`. Tools marked "confirm" need `confirm: true`, set only after the user agrees; `schedule_article`, `publish_article`, `update_live_article` and `delete_article` also take `dryRun: true`.
 

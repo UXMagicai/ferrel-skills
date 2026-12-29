@@ -1,6 +1,6 @@
 ---
 name: backlinks
-description: Analyse a site's backlink profile and find link opportunities with SEOsorted — live backlinks, anchor-text distribution, links gained and lost, Domain Rating, the backlink gap versus competitors and managed backlink package progress. Use when the user asks about backlinks, link building targets, domain authority, who links to competitors, lost links, anchor text, or their backlink package progress.
+description: Analyse a site's backlink profile and find link opportunities with Ferrel — live backlinks, anchor-text distribution, links gained and lost, Domain Rating, the backlink gap versus competitors and managed backlink package progress. Use when the user asks about backlinks, link building targets, domain authority, who links to competitors, lost links, anchor text, or their backlink package progress.
 ---
 
 # Backlinks

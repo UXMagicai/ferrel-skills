@@ -1,6 +1,6 @@
 ---
 name: youtube-creator-outreach
-description: Build and manage a list of YouTube creators to partner with or pitch in the user's niche — channels AI engines cite, found and vetted with live channel stats and SEOsorted's saved inspiration channels. Use when the user asks for YouTube influencer outreach, creator partnerships, sponsored video targets, or which YouTubers to work with.
+description: Build and manage a list of YouTube creators to partner with or pitch in the user's niche — channels AI engines cite, found and vetted with live channel stats and Ferrel's saved inspiration channels. Use when the user asks for YouTube influencer outreach, creator partnerships, sponsored video targets, or which YouTubers to work with.
 ---
 
 # YouTube creator outreach

@@ -61,6 +61,6 @@ The scripts live in this skill's [scripts](scripts/) folder; call them by absolu
 - **Security and crawl access:** security headers, mixed content, llms.txt, AI-crawler access, soft-404, security.txt.
 - **Lighthouse for every page:** performance, accessibility, best practices and SEO, with Core Web Vitals and the failing audits.
 
-## With SEOsorted connected
+## With Ferrel connected
 
 Add search context from `get_search_traffic` (Search Console clicks and queries) to the summary when you present the report. Offer `seo-audit` to track the fixes.

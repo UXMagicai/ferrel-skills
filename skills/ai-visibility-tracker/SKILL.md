@@ -1,6 +1,6 @@
 ---
 name: ai-visibility-tracker
-description: Track how often ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention or cite the user's brand versus competitors, using SEOsorted's tracked buyer prompts and scans. Use when the user asks about AI visibility, GEO, AEO, LLM visibility, share of voice in AI answers, whether ChatGPT recommends them, or "are we showing up in AI search".
+description: Track how often ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention or cite the user's brand versus competitors, using Ferrel's tracked buyer prompts and scans. Use when the user asks about AI visibility, GEO, AEO, LLM visibility, share of voice in AI answers, whether ChatGPT recommends them, or "are we showing up in AI search".
 ---
 
 # AI visibility tracker

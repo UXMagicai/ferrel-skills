@@ -1,6 +1,6 @@
 ---
 name: statistics-page
-description: Research and produce a sourced statistics page ("<topic> statistics 2026") that journalists, bloggers and AI engines cite and link to, using web research and SEOsorted generation. Use when the user wants a linkable asset, a statistics or data roundup page, PR-friendly content, or content that earns backlinks.
+description: Research and produce a sourced statistics page ("<topic> statistics 2026") that journalists, bloggers and AI engines cite and link to, using web research and Ferrel generation. Use when the user wants a linkable asset, a statistics or data roundup page, PR-friendly content, or content that earns backlinks.
 ---
 
 # Statistics page

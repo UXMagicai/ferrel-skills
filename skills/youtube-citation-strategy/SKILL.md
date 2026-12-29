@@ -1,6 +1,6 @@
 ---
 name: youtube-citation-strategy
-description: Find which YouTube videos AI engines and Google AI Overviews cite for the user's topics, read their transcripts, size the YouTube competition, and plan and script videos the brand can make to be cited instead, with SEOsorted. Use when the user asks about YouTube SEO for AI search, which videos ChatGPT or AI Overviews cite, video content strategy, YouTube topics, or writing YouTube scripts.
+description: Find which YouTube videos AI engines and Google AI Overviews cite for the user's topics, read their transcripts, size the YouTube competition, and plan and script videos the brand can make to be cited instead, with Ferrel. Use when the user asks about YouTube SEO for AI search, which videos ChatGPT or AI Overviews cite, video content strategy, YouTube topics, or writing YouTube scripts.
 ---
 
 # YouTube citation strategy

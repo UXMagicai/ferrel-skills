@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: Plan and manage the publishing schedule for SEOsorted articles — see what is scheduled and published on the calendar, which destinations are connected and whether deliveries failed, fill gaps with content ideas, and schedule ready articles on a steady cadence. Use when the user asks about their content calendar, publishing schedule, why posts stopped going out, what's publishing next, what to write next, or wants to schedule articles.
+description: Plan and manage the publishing schedule for Ferrel articles — see what is scheduled and published on the calendar, which destinations are connected and whether deliveries failed, fill gaps with content ideas, and schedule ready articles on a steady cadence. Use when the user asks about their content calendar, publishing schedule, why posts stopped going out, what's publishing next, what to write next, or wants to schedule articles.
 ---
 
 # Content calendar

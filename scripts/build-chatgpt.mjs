@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds dist/seosorted-chatgpt.zip, the package uploaded at platform.openai.com/plugins.
+// Builds dist/ferrel-chatgpt.zip, the package uploaded at platform.openai.com/plugins.
 // Layout: plugin.json, mcp.json, assets/, skills/ at the ZIP root.
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const stage = join(root, "dist", "chatgpt");
-const zip = join(root, "dist", "seosorted-chatgpt.zip");
+const zip = join(root, "dist", "ferrel-chatgpt.zip");
 
 // Skills that need a local machine (Python, Lighthouse) cannot run inside ChatGPT.
 const EXCLUDED_SKILLS = new Set(["technical-audit-report"]);

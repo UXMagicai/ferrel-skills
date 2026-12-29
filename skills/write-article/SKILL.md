@@ -1,11 +1,11 @@
 ---
 name: write-article
-description: Write and generate one SEO article with SEOsorted's pipeline — SERP research, competitor analysis, grounded research with citations, outline, draft, humanizing, internal links, images in the workspace's preset style, and meta tags. Use when the user asks to write a blog post, article, guide or how-to for a keyword, or to create content for their site.
+description: Write and generate one SEO article with Ferrel's pipeline — SERP research, competitor analysis, grounded research with citations, outline, draft, humanizing, internal links, images in the workspace's preset style, and meta tags. Use when the user asks to write a blog post, article, guide or how-to for a keyword, or to create content for their site.
 ---
 
 # Write one article
 
-SEOsorted writes in the workspace's own brand voice, image preset and research settings. The agent's job is choosing the right target, giving a sharp brief, and checking the result.
+Ferrel writes in the workspace's own brand voice, image preset and research settings. The agent's job is choosing the right target, giving a sharp brief, and checking the result.
 
 ## Steps
 
@@ -19,8 +19,8 @@ SEOsorted writes in the workspace's own brand voice, image preset and research s
 
 ## Output
 
-Title, word count, URL slug, meta title/description, image count, and anything that needs a human edit. Articles started from Claude, including Claude Code, are written without AI images: offer `set_stock_featured_image`, or AI images in the SEOsorted dashboard. Then offer `content-calendar` to schedule it or `publish-to-cms` to publish now.
+Title, word count, URL slug, meta title/description, image count, and anything that needs a human edit. Articles started from Claude, including Claude Code, are written without AI images: offer `set_stock_featured_image`, or AI images in the Ferrel dashboard. Then offer `content-calendar` to schedule it or `publish-to-cms` to publish now.
 
 ## Guardrails
 
-Never paste a "generated" article you wrote yourself into the workspace as if SEOsorted produced it. If the user wants their own copy, create the draft with their text as the brief and say so.
+Never paste a "generated" article you wrote yourself into the workspace as if Ferrel produced it. If the user wants their own copy, create the draft with their text as the brief and say so.

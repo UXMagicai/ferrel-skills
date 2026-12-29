@@ -1,6 +1,6 @@
 ---
 name: seo-audit
-description: Run and explain a technical and on-page SEO audit of the user's website with SEOsorted. Use when the user asks for an SEO audit, site health check, "what's wrong with my site", technical SEO issues, broken pages, crawl errors, or wants a prioritized fix list. Starts an audit, waits for it, and turns the issues into a ranked action plan with step-by-step fixes.
+description: Run and explain a technical and on-page SEO audit of the user's website with Ferrel. Use when the user asks for an SEO audit, site health check, "what's wrong with my site", technical SEO issues, broken pages, crawl errors, or wants a prioritized fix list. Starts an audit, waits for it, and turns the issues into a ranked action plan with step-by-step fixes.
 ---
 
 # SEO audit

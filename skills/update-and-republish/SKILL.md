@@ -1,6 +1,6 @@
 ---
 name: update-and-republish
-description: Edit an existing SEOsorted article and push the update live — score it, rewrite passages, humanise, fix the title, meta description and slug, add internal links, regenerate the featured image or add section images, then republish to the CMS with the user's confirmation. Use when the user asks to edit, update, improve, fix or rewrite an article, change its images, or push changes to a published post.
+description: Edit an existing Ferrel article and push the update live — score it, rewrite passages, humanise, fix the title, meta description and slug, add internal links, regenerate the featured image or add section images, then republish to the CMS with the user's confirmation. Use when the user asks to edit, update, improve, fix or rewrite an article, change its images, or push changes to a published post.
 ---
 
 # Update and republish

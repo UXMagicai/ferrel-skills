@@ -1,6 +1,6 @@
 ---
 name: topic-clusters
-description: Plan topic clusters (pillar page plus supporting articles) for topical authority using SEOsorted keyword data. Use when the user asks for a content strategy, content plan, topic clusters, pillar pages, topical authority, a content roadmap, or how to organize many keywords into a site structure with internal links.
+description: Plan topic clusters (pillar page plus supporting articles) for topical authority using Ferrel keyword data. Use when the user asks for a content strategy, content plan, topic clusters, pillar pages, topical authority, a content roadmap, or how to organize many keywords into a site structure with internal links.
 ---
 
 # Topic clusters
