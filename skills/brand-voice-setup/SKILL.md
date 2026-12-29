@@ -1,15 +1,15 @@
 ---
 name: brand-voice-setup
-description: Define a website's brand voice, tone, audience and writing rules so every SEOsorted-generated article sounds like the brand, by analysing the site's best existing pages, and save it to the workspace. Use when the user asks to set up brand voice, writing style, tone of voice, content guidelines, or says generated articles don't sound like them — and before any bulk content run.
+description: Define a website's brand voice, tone, audience and writing rules so every Ferrel-generated article sounds like the brand, by analysing the site's best existing pages, and save it to the workspace. Use when the user asks to set up brand voice, writing style, tone of voice, content guidelines, or says generated articles don't sound like them — and before any bulk content run.
 ---
 
 # Brand voice setup
 
 ## Steps
 
-1. `manage_site_settings` `operation: "get"` — current business profile, brand voice, voice preset, tone, perspective and global article instructions.
+1. `get_site_settings` — current business profile, brand voice, voice preset, tone, perspective and global article instructions.
 2. Pick 3–5 of the site's best pages (the user's picks, or top pages from `get_search_traffic` `view: "top_pages"`).
-3. `manage_site_settings` `operation: "analyze_brand_voice"` with `urls` (up to 5) and/or `text_samples` (pasted copy), `save` omitted — it derives a voice guide with an AI model and returns it without storing it.
+3. `analyze_brand` `kind: "voice"` with `urls` (up to 5) and/or `text_samples` (pasted copy) — it derives a voice guide with an AI model and returns it without storing it.
 4. Shape it into a profile:
    - **Audience:** who reads, what they already know, what they worry about.
    - **Tone:** 3 adjectives, each with "this, not that" (e.g. "direct, not blunt").
@@ -17,7 +17,7 @@ description: Define a website's brand voice, tone, audience and writing rules so
    - **Hard constraints:** claims that need sources, words never to use, legal or medical limits, how to handle prices.
    - **Two short samples:** one intro paragraph and one product mention written in the voice.
 5. Show it to the user and refine.
-6. Once approved, save with `manage_site_settings` `operation: "update"` (ADMIN) and `settings`:
+6. Once approved, save with `update_site_settings` (ADMIN) and `settings`:
    - `brandVoice` — the profile text.
    - `targetPersona` — the audience line.
    - `defaultTone`, `defaultPerspective`, `defaultVoicePreset` — the closest presets (values are listed in the tool schema).

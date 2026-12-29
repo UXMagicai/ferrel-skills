@@ -1,14 +1,14 @@
 {
-  "name": "seosorted",
-  "displayName": "SEOsorted",
-  "version": "1.0.0",
-  "description": "SEO and AI-search visibility for your agent: site and page audits, keyword and SERP research, domain authority and backlinks, cannibalization checks, article generation, editing and CMS publishing, Search Console and GA4 analytics, AI citation outreach, AI crawler analytics and YouTube research — powered by SEOsorted.ai.",
+  "name": "ferrel",
+  "displayName": "Ferrel",
+  "version": "1.1.0",
+  "description": "SEO and AI-search visibility for your agent: site and page audits, keyword and SERP research, domain authority and backlinks, cannibalization checks, article generation, editing and CMS publishing, Search Console and GA4 analytics, AI citation outreach, AI crawler analytics and YouTube research — powered by Ferrel.",
   "author": {
-    "name": "SEOsorted",
+    "name": "Ferrel",
     "email": "hello@seosorted.ai",
-    "url": "https://seosorted.ai"
+    "url": "https://ferrel.ai"
   },
-  "homepage": "https://seosorted.ai",
+  "homepage": "https://ferrel.ai",
   "repository": "https://github.com/UXMagicai/seosorted-skills",
   "license": "MIT",
   "keywords": [
@@ -26,5 +26,6 @@
     "backlinks",
     "serp",
     "youtube"
-  ]
+  ],
+  "privacyPolicyUrl": "https://ferrel.ai/legal/privacy-policy"
 }

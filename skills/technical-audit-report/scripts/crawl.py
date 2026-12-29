@@ -15,7 +15,7 @@ APEX = urlparse(_arg).netloc.lower().removeprefix("www.")
 WWW = "www." + APEX
 HOSTS = {APEX, WWW}
 START = [f"https://{APEX}/", f"https://{WWW}/"]
-UA = "Mozilla/5.0 (compatible; SEOsortedAudit/1.0; +https://seosorted.ai)"
+UA = "Mozilla/5.0 (compatible; FerrelAudit/1.0; +https://ferrel.ai)"
 MAX_PAGES = int(sys.argv[3]) if len(sys.argv) > 3 else 300
 S = requests.Session()
 S.headers["User-Agent"] = UA
@@ -226,7 +226,7 @@ def main():
     for path in ["/robots.txt", "/llms.txt", "/favicon.ico", "/sitemap_index.xml", "/.well-known/security.txt", "/humans.txt"]:
         r, ms, err = fetch(f"https://{PRIMARY}" + path)
         site[path] = {"status": r.status_code if r is not None else None, "body": (r.text[:3000] if r is not None and r.status_code == 200 else ""), "ctype": r.headers.get("content-type", "") if r is not None else ""}
-    r, _, _ = fetch(f"https://{PRIMARY}/this-page-should-not-exist-seosorted-404-check")
+    r, _, _ = fetch(f"https://{PRIMARY}/this-page-should-not-exist-ferrel-404-check")
     site["soft404"] = {"status": r.status_code if r is not None else None, "title": BeautifulSoup(r.text, "html.parser").title.get_text(strip=True) if r is not None and BeautifulSoup(r.text, "html.parser").title else ""}
     bots = {
         "Googlebot": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",

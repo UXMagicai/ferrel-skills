@@ -1,24 +1,24 @@
 ---
 name: seo-report
-description: Produce an SEO performance report from SEOsorted's Google Search Console and GA4 data — clicks, impressions, CTR, position, sessions, conversions, revenue by channel, AI-assistant referrals, top pages and queries, content attribution, winners and losers — for a weekly review or a client. Use when the user asks how their SEO is doing, for an SEO report, traffic report, Search Console or GA4 summary, which articles drive traffic or conversions, or why traffic changed.
+description: Produce an SEO performance report from Ferrel's Google Search Console and GA4 data — clicks, impressions, CTR, position, sessions, conversions, revenue by channel, AI-assistant referrals, top pages and queries, content attribution, winners and losers — for a weekly review or a client. Use when the user asks how their SEO is doing, for an SEO report, traffic report, Search Console or GA4 summary, which articles drive traffic or conversions, or why traffic changed.
 ---
 
 # SEO report
 
-Every `get_search_traffic` view is free and reads synced data up to yesterday. `days` sets the window (default 28; 90 for quarterly); the previous window of the same length is the comparison.
+`get_performance_summary`, `get_search_traffic` (Search Console) and `get_website_traffic` (GA4) are free and read synced data up to yesterday. `days` sets the window (default 28; 90 for quarterly); the previous window of the same length is the comparison.
 
 ## Steps
 
-1. `get_search_traffic` `view: "kpis"` — the headline cards: traffic, AI mention rate, AI-crawler visits, backlinks and authority, each with change.
-2. `view: "what_changed"` — notable gains and drops (pages, queries, AI mentions), each with a suggested action.
-3. Search Console: `view: "overview"` (clicks, impressions, CTR, position) and `view: "top_pages"`.
-4. GA4 (if connected):
+1. `get_performance_summary` `view: "numbers"` — the headline cards: traffic, AI mention rate, AI-crawler visits, backlinks and authority, each with change.
+2. `get_performance_summary` `view: "changes"` — notable gains and drops (pages, queries, AI mentions), each with a suggested action.
+3. Search Console: `get_search_traffic` `view: "overview"` (clicks, impressions, CTR, position) and `view: "top_pages"`.
+4. GA4 (if connected), with `get_website_traffic`:
    - `view: "traffic"` — sessions, users, engagement, key events and revenue by channel, source, country and device, plus AI-assistant referrers.
-   - `view: "content_performance"` — sessions and key events per article, articles down 30%+, articles AI assistants send visitors to.
-   - `view: "attribution"` — which sources bring key events and revenue.
-5. Next steps: `view: "opportunities"` and `view: "decaying"`.
-6. Optional depth: `view: "page"` with `page_url` for a page that moved a lot; `traffic` / `attribution` also accept `page_url`.
-7. AI-search side: `track_ai_search_visibility` `operation: "summary"` and `get_ai_bot_traffic` `view: "summary"`.
+   - `view: "articles"` — sessions and key events per article, articles down 30%+, articles AI assistants send visitors to.
+   - `view: "sources"` — which sources bring key events and revenue.
+5. Next steps: `get_search_traffic` `view: "opportunities"` and `view: "decaying"`.
+6. Optional depth: `get_search_traffic` `view: "page"` with `page_url` for a page that moved a lot; `get_website_traffic` `traffic` / `sources` also accept `page_url`.
+7. AI-search side: `get_ai_visibility` `view: "summary"` and `get_ai_bot_traffic` `view: "summary"`.
 
 ## Report structure
 

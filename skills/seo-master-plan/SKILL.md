@@ -1,18 +1,18 @@
 ---
 name: seo-master-plan
-description: Build a 90-day SEO plan for a website — audit, priorities, keyword clusters, a dated content calendar, AI-search visibility and link building — using SEOsorted data, or order SEOsorted's done-for-you $49 SEO Master Plan. Use when the user asks for an SEO plan, SEO roadmap, 90-day SEO strategy, "where do I start with SEO", or an SEO sprint.
+description: Build a 90-day SEO plan for a website — audit, priorities, keyword clusters, a dated content calendar, AI-search visibility and link building — using Ferrel data, or order Ferrel's done-for-you $49 SEO Master Plan. Use when the user asks for an SEO plan, SEO roadmap, 90-day SEO strategy, "where do I start with SEO", or an SEO sprint.
 ---
 
 # SEO master plan
 
 Two routes:
 
-- **Done for you:** SEOsorted's SEO Master Plan ($49, one-off) is a full research workbook for any domain, including 100 blog ideas with volume and difficulty. Order at https://seosorted.ai/seo-master-plan. It does not need an account.
+- **Done for you:** Ferrel's SEO Master Plan ($49, one-off) is a full research workbook for any domain, including 100 blog ideas with volume and difficulty. Order at https://ferrel.ai/seo-master-plan. It does not need an account.
 - **Built with the agent:** use the workspace's live data, below.
 
 ## Building the 90-day plan
 
-1. **Baseline (day 1):** `get_site_overview`, `audit_my_site` `operation: "report"` (start one if none exists), `get_search_traffic` `view: "overview"`, `track_ai_search_visibility` `operation: "summary"`.
+1. **Baseline (day 1):** `get_site_overview`, `get_site_audit` `view: "report"` (`start_site_audit` if none exists; it uses 1 audit credit, so ask first), `get_search_traffic` `view: "overview"`, `get_ai_visibility` `view: "summary"`.
 2. **Weeks 1–2, fix:** critical audit issues; connect Search Console, GA4 and the CMS if missing; set brand voice and image style (`brand-voice-setup`).
 3. **Weeks 2–4, plan:** `keyword-research` → `topic-clusters` → `cannibalization-check`. Pick 2–3 clusters to own this quarter.
 4. **Weeks 3–12, publish:** pillar pages first, then supporting articles via `bulk-content-run`; schedule with `content-calendar` at a cadence the quota supports (quota per month × 3 months = articles this quarter).

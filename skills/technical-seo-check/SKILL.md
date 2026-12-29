@@ -1,6 +1,6 @@
 ---
 name: technical-seo-check
-description: Free technical SEO check for any website — robots.txt rules (including AI crawlers like GPTBot and ClaudeBot), XML sitemap health, indexability, canonical tags, meta robots, titles, meta descriptions, headings, structured data, Core Web Vitals and broken links on key pages. Uses SEOsorted's free page checks when connected, the agent's own fetch tools otherwise. Use when the user asks for a quick technical SEO check, robots.txt review, sitemap check, "can Google index my site", or "is my site blocking AI bots".
+description: Free technical SEO check for any website — robots.txt rules (including AI crawlers like GPTBot and ClaudeBot), XML sitemap health, indexability, canonical tags, meta robots, titles, meta descriptions, headings, structured data, Core Web Vitals and broken links on key pages. Uses Ferrel's free page checks when connected, the agent's own fetch tools otherwise. Use when the user asks for a quick technical SEO check, robots.txt review, sitemap check, "can Google index my site", or "is my site blocking AI bots".
 allowed-tools: WebFetch Bash(curl *)
 ---
 
@@ -8,15 +8,15 @@ allowed-tools: WebFetch Bash(curl *)
 
 Site-wide quick check. For one page in depth use `page-seo-audit`; for a full crawl with tracked issues and fix steps, `seo-audit`.
 
-## With SEOsorted connected (preferred)
+## With Ferrel connected (preferred)
 
-`audit_any_page` works on any public URL and uses no credits (rate-limited per workspace).
+`audit_page` works on any public URL and uses no credits (rate-limited per workspace).
 
-1. **robots.txt:** `operation: "robots"` with `url: "https://<domain>/"` — user agents, sitemaps, crawl-delay, and whether Googlebot, Bingbot and each AI crawler (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot…) may fetch the path.
-2. **Sitemap:** `operation: "sitemap"` with the site URL (or the sitemap URL) — URL count, child sitemaps, latest `lastmod`, off-host URLs.
-3. **Key pages** (home plus 3–5 important pages): `operation: "audit"` per `url` — title, meta description, canonical, meta robots, H1s, JSON-LD, hreflang, HTTPS and mixed content, alt text, with a fix per issue.
-4. **Links:** `operation: "links"` with the home page `url` — HTTP status of up to 50 links, broken ones flagged.
-5. **Speed:** `operation: "speed"` on the home page — PageSpeed mobile score and LCP, CLS, INP.
+1. **robots.txt:** `check: "robots"` with `url: "https://<domain>/"` — user agents, sitemaps, crawl-delay, and whether Googlebot, Bingbot and each AI crawler (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, CCBot…) may fetch the path.
+2. **Sitemap:** `check: "sitemap"` with the site URL (or the sitemap URL) — URL count, child sitemaps, latest `lastmod`, off-host URLs.
+3. **Key pages** (home plus 3–5 important pages): `check: "seo"` per `url` — title, meta description, canonical, meta robots, H1s, JSON-LD, hreflang, HTTPS and mixed content, alt text, with a fix per issue.
+4. **Links:** `check: "links"` with the home page `url` — HTTP status of up to 50 links, broken ones flagged.
+5. **Speed:** `check: "speed"` on the home page — PageSpeed mobile score and LCP, CLS, INP.
 
 Only HTML is fetched; JavaScript is not executed, so say so for JS-rendered sites.
 

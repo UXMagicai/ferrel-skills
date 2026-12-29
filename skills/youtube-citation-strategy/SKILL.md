@@ -1,6 +1,6 @@
 ---
 name: youtube-citation-strategy
-description: Find which YouTube videos AI engines and Google AI Overviews cite for the user's topics, read their transcripts, size the YouTube competition, and plan and script videos the brand can make to be cited instead, with SEOsorted. Use when the user asks about YouTube SEO for AI search, which videos ChatGPT or AI Overviews cite, video content strategy, YouTube topics, or writing YouTube scripts.
+description: Find which YouTube videos AI engines and Google AI Overviews cite for the user's topics, read their transcripts, size the YouTube competition, and plan and script videos the brand can make to be cited instead, with Ferrel. Use when the user asks about YouTube SEO for AI search, which videos ChatGPT or AI Overviews cite, video content strategy, YouTube topics, or writing YouTube scripts.
 ---
 
 # YouTube citation strategy
@@ -8,9 +8,9 @@ description: Find which YouTube videos AI engines and Google AI Overviews cite f
 ## 1. What gets cited
 
 1. Pick 3–10 search intents the business should own (from `keyword-research` or the AI visibility gap list).
-2. `find_youtube_videos_cited_by_ai` with `intents`, `max_videos_per_intent: 3`, `transcript_mode: "summary"` (`"full"` only for a few videos in depth), `country: "auto"`. Free.
+2. `find_youtube_videos_cited_by_ai` with `intents`, `max_videos_per_intent: 3`, `transcript_mode: "summary"` (`"full"` only for a few videos in depth), `country: "auto"`. 1 keyword lookup credit per intent and country; say the total first.
 3. Per intent note: whether an AI Overview appeared and cited videos, which channels win, length and format, what the transcripts cover that a written article does not.
-4. Size each intent: `research_youtube` `operation: "keyword_research"` with `query` (the intent) — Google volume plus a low/medium/high competition reading of the YouTube results (1 keyword lookup credit). For a winning video, `research_youtube` `operation: "video_details"` with `video`, `transcript: true` (free).
+4. Size each intent: `research_youtube_keywords` with `query` (the intent) — Google volume plus a low/medium/high competition reading of the YouTube results (1 keyword lookup credit). For a winning video, `get_youtube_video` with `video`, `transcript: true` (free).
 
 ## 2. Plan
 
@@ -18,14 +18,13 @@ One row per video to make: intent, angle that beats the cited video, format, tar
 
 ## 3. Topics and scripts (needs a connected YouTube channel)
 
-`plan_youtube_videos`:
-- `operation: "strategy"` and `"topics"` for the existing plan; `"starter_topics"` works without a channel.
-- `operation: "add_topic"` with `title`, `target_keyword`, `format` and `brief` per planned video (EDITOR); `"suggest_titles"` with `target_keyword` for title options.
-- `operation: "write_script"` with `topic_id` — background job (poll `check_job_status`), one YouTube-script credit. Say so before starting.
-- `operation: "read_script"` with `script_id` to review: citation-readiness checks, YouTube title, description, tags.
-- `operation: "edit_script"` with `script_id` and `instruction` for AI edits (at least 1 AI credit, more if it researches); `"update_script"` with `body`, `seo_title`, `seo_description`, `seo_tags` and `base_version` for your own edits (free).
-- `operation: "export_script"` with `export_format: "md"` (or `"txt"` for a teleprompter).
-- `delete_script` / `delete_topics` only when the user asks.
+- `get_video_plan` `view: "strategy"` and `view: "topics"` for the existing plan. `generate_video_topics` finds new ones; `source: "website"` works without a channel when there are no topics yet.
+- `add_video_topic` with `title`, `target_keyword`, `format` and `brief` per planned video (EDITOR); `suggest_titles` `for: "video"` with `keyword` for title options.
+- `write_video_script` with `topic_id` — background job (poll `check_job_status`), one YouTube-script credit. Say so before starting.
+- `get_video_script` with `script_id` to review: citation-readiness checks, YouTube title, description, tags.
+- `revise_video_script` with `script_id` and `instruction` for AI edits (at least 1 AI credit, more if it researches); `update_video_script` with `body`, `seo_title`, `seo_description`, `seo_tags` and `base_version` for your own edits (free).
+- `get_video_script` with `format: "markdown"` to export it (or `"spoken_text"` for a teleprompter).
+- `delete_video_script` / `delete_video_topics` only when the user asks (both need `confirm: true`).
 
 ## Guardrails
 
